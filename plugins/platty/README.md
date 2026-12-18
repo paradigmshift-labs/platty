@@ -19,6 +19,7 @@ $platty:platty-search Which API does the Slow Queries screen call, and which dat
 In Claude Code, use `/platty:platty-search` with the same question.
 
 - [Skill instructions](skills/platty-search/SKILL.md)
-- [Platty project reference](skills/platty-search/references/project-notes.md)
+- [Platty project reference: yugabyted-ui](skills/platty-search/references/project-notes.md)
+- [Platty project reference: YugabyteDB Anywhere](skills/platty-search/references/project-notes-yba.md)
 
-The eight reference documents support this one skill; they are not separate skills.
+The nine reference documents support this one skill; they are not separate skills.

@@ -26,12 +26,15 @@ The plugin does not supply your access credential.
 | MCP connection name | `platty` |
 | MCP endpoint | `https://meko-poc.platty-ai.com/mcp` |
 | Expected default project | `yugabyted-ui` |
+| YugabyteDB Anywhere connection name | `platty-yba` |
+| YugabyteDB Anywhere endpoint | `https://meko-poc.platty-ai.com/yba/mcp` |
+| YugabyteDB Anywhere default project | `YBA PoC` |
 | Marketplace | `platty` |
 | Plugin | `platty` |
 | Skill | `platty-search` |
-| Package version | `0.0.10-demo.3` |
+| Package version | `0.0.10-demo.4` |
 
-The package contains one plugin, one English skill and eight English reference
+The package contains one plugin, one English skill and nine English reference
 files. It includes separate [Codex](config/codex.config.toml.example) and
 [Claude Code](config/claude.mcp.json.example) connection templates.
 Register the Git source with `--ref feat/demo` to select this distribution.
@@ -47,6 +50,8 @@ Project observations were checked on November 16, 2026 (Asia/Seoul). Refresh
 repository and tool availability from the server when starting a new session.
 The currently observed capability gaps are described in the
 [project notes](plugins/platty/skills/platty-search/references/project-notes.md).
+YugabyteDB Anywhere has its own
+[project notes](plugins/platty/skills/platty-search/references/project-notes-yba.md).
 
 Install from Git with `feat/demo` explicitly.
 Registering the repository without a ref selects the default distribution.
