@@ -6,19 +6,24 @@ description: Use when developers ask about screens, APIs, services, SQL, tables,
 # Platty Search
 
 Answer from the authorized project's source evidence. Accuracy takes priority
-over a quick answer. Read [project notes](references/project-notes.md) first.
+over a quick answer. First read the project notes of the connection you use:
+`platty` → [yugabyted-ui notes](references/project-notes.md); `platty-yba` →
+[YugabyteDB Anywhere notes](references/project-notes-yba.md).
 
 ## Connection and preparation
 
-Use only the configured `platty` MCP connection for project retrieval. Verify
-its project identity; the connection name alone does not prove which server
+Use only a configured Platty MCP connection for project retrieval: `platty`
+serves yugabyted-ui and `platty-yba` serves YugabyteDB Anywhere (YBA). Use the
+one for the product the question is about; when both are configured and the
+question does not say which product, ask. Never use one to fill the other's
+gap. Verify its project identity; the connection name alone does not prove which server
 it serves. Inspect live tool schemas; runtime prefixes can vary. Do not run the
 Platty CLI, read local
 application files, change data, or invoke the application APIs being studied.
 
 Once per session, call `context_status`, `workspace_repo_list`, and
 `code_search_guide_get` on this connection. Omit `projectId` to use its default;
-check the echoed project against the expected `yugabyted-ui` (use `project_get`
+check the echoed project against the one its notes expect (use `project_get`
 with `view: summary` for its name if status returns only its ID). If it differs,
 report the mismatch and clarify the intended project before reading its content.
 Map repository names to the returned `repoId` values.

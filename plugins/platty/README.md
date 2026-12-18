@@ -1,10 +1,11 @@
 # Platty Search
 
-This plugin contains one English skill: `platty-search`, with eight reference
+This plugin contains one English skill: `platty-search`, with nine reference
 files. It investigates screens, APIs, services, SQL, data definitions, batch
-source, and change impact through the configured **`platty`** MCP connection.
-It checks that the project is the expected `yugabyted-ui` before retrieving
-project content. Design drafts require an explicit request.
+source, and change impact through a configured Platty MCP connection:
+**`platty`** for `yugabyted-ui` or **`platty-yba`** for YugabyteDB Anywhere
+(`YBA PoC`). It checks that the project matches the connection's notes before
+retrieving project content. Design drafts require an explicit request.
 
 Follow the [installation guide](../../GETTING_STARTED.md) or the
 [HTML manual](../../guide/en/platty-demo.html). MCP authentication is separate
@@ -19,6 +20,7 @@ $platty:platty-search Which API does the Slow Queries screen call, and which dat
 In Claude Code, use `/platty:platty-search` with the same question.
 
 - [Skill instructions](skills/platty-search/SKILL.md)
-- [Platty project reference](skills/platty-search/references/project-notes.md)
+- [Platty project reference: yugabyted-ui](skills/platty-search/references/project-notes.md)
+- [Platty project reference: YugabyteDB Anywhere](skills/platty-search/references/project-notes-yba.md)
 
-The eight reference documents support this one skill; they are not separate skills.
+The nine reference documents support this one skill; they are not separate skills.
